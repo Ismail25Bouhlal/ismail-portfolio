@@ -1,0 +1,18 @@
+export const techColors: Record<string, string> = {
+  "React.js": "bg-sky-500/20 text-sky-100",
+  React: "bg-sky-500/20 text-sky-100",
+  "Next.js": "bg-cyan-500/20 text-cyan-200",
+  TypeScript: "bg-blue-500/20 text-blue-200",
+  "Node.js": "bg-emerald-500/20 text-emerald-200",
+  PHP: "bg-indigo-500/20 text-indigo-200",
+  MySQL: "bg-teal-500/20 text-teal-200",
+  Prisma: "bg-purple-500/20 text-purple-200",
+  PostgreSQL: "bg-indigo-500/20 text-indigo-200",
+  JavaScript: "bg-amber-500/20 text-amber-100",
+  "Web Scraping": "bg-violet-500/20 text-violet-200",
+  "Email Automation": "bg-rose-500/20 text-rose-200",
+  "Solana.js": "bg-fuchsia-500/20 text-fuchsia-200",
+  Blockchain: "bg-cyan-500/20 text-cyan-200",
+  "Discord API": "bg-indigo-500/20 text-indigo-200",
+  "OpenAI API": "bg-emerald-500/20 text-emerald-200",
+};

@@ -16,7 +16,7 @@ export const projects = [
     description:
       "Full ERP for real estate developers. 4 roles (Super-Admin, Admin, Sales, Finance), KPI dashboard with Total Sales, Expenses, Profit, and Available Units. Real-time filtering.",
     tech: ["Next.js", "TypeScript", "Node.js", "Prisma", "PostgreSQL"],
-    live: "https://vtind.com/promoteur/dashboard",
+    live: "https://app.immo360pro.com/login",
     github: "https://github.com/Ismail25Bouhlal/promoteur",
     featured: true,
     badge: "🟢 Live Project",
